@@ -1,10 +1,10 @@
 # Evaluating Side-Channel Leakage and Countermeasures in ML-KEM Decapsulation on ARM Cortex-M4
 
-**Team Member:** Dhrisha Bhosale
+
 
 ---
 
-## Project Overview
+## Overview
 
 This project evaluates power side-channel leakage in **ML-KEM (CRYSTALS-Kyber)**—the NIST-standardized post-quantum key encapsulation mechanism—running on an **ARM Cortex-M4** microcontroller.
 
